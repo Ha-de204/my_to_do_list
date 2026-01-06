@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fafafa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.App {
+  text-align: center;
+}
+
+h1 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.TodoWrapper {
+  background: #222251;
+  margin-top: 5rem;
+  padding: 2rem;
+  border-radius: 5px;
+  width: 600px;
+}
+
+.TodoForm {
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: stretch;
+}
+
+.form-input {
+  outline: none;
+  background: none;
+  border: 1px solid #fff;
+  padding: 0.5rem 1rem;
+  margin-top: 0;
+  margin-bottom: 0;
+  width: auto;
+  color: #fff;
+  flex-grow: 1;
+}
+
+.form-input:focus{
+  border-color: #c5aeff;
+}
+
+.form-input::placeholder {
+  color: #ffffff4d;
+}
+
+.form-btn {
+  background: #406990;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 0.55rem;
+  cursor: pointer;
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.form-btn:hover {
+  background-color: #011629;
+}
+
+.form-btn:active {
+  background-color: #406990;
+  cursor: pointer;
+
+}
+
+.Todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #6f97b4;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}
+
+.fa-trash {
+  margin-left: 0.75rem;
+}
+
+.incompleted {
+  color: #fff;
+  cursor: pointer;
+}
+
+.completed {
+  color: #c5aeff;
+  text-decoration: line-through;
+  cursor: pointer;
+}
+
+.edit-icon,
+.delete-icon {
+  cursor: pointer;
+}
+
+.edit-screen-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.cancel-btn {
+  margin-top: 1.5rem;
+  background-color: #fff;
+  color: #000; 
+  border: 1px solid #000;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #ff4d4d;
+  color: white;
+}
+
+.edit-screen-container h1 {
+  margin-bottom: 2rem;
+}
+
+.todo-actions {
+  display: none; 
+  gap: 10px;
+}
+
+.Todo.show-actions .todo-actions {
+  display: flex;
+}
+
+.todo-text {
+  flex-grow: 1;
+  cursor: pointer;
+}
+
+.Todo p {
+  text-align: left; 
+  flex: 1;          
+  margin: 0;        
+  padding-left: 5px; 
+}
