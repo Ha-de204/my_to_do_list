@@ -49,11 +49,16 @@ export const TodoWrapper = () => {
     };
 
     const deleteTodo = async (id) => {
-        try {
-            await axios.delete(`http://localhost:5000/delete/${id}`);
-            setTodos(todos.filter(todo => todo._id !== id));
-        } catch (e) {
-            console.error("Lỗi khi xóa:", e);
+        const confirmDelete = window.confirm("Bạn có chắc chắn muốn xóa công việc này không?");
+
+        if (confirmDelete) {
+            try {
+                await axios.delete(`http://localhost:5000/delete/${id}`);
+                setTodos(todos.filter(todo => todo._id !== id));
+            } catch (e) {
+                console.error("Lỗi khi xóa:", e);
+                alert("Không thể xóa, vui lòng thử lại!");
+            }
         }
     };
 
